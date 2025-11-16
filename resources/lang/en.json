@@ -1,0 +1,22 @@
+{
+  "Dashboard": "Dashboard",
+  "Customers": "Customers",
+  "Products": "Products",
+  "Sales": "Sales",
+  "Settings": "Settings",
+  "Email": "Email",
+  "Password": "Password",
+  "Save": "Save",
+  "Cancel": "Cancel",
+  "New Customer": "New Customer",
+  "New Product": "New Product",
+  "New Sale": "New Sale",
+  "Create": "Create",
+  "Edit": "Edit",
+  "Delete": "Delete",
+  "Search...": "Search...",
+  "Actions": "Actions",
+  "Customer": "Customer",
+  "Total Sales": "Total Sales",
+  "Accounts Receivable": "Accounts Receivable"
+}

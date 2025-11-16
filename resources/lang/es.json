@@ -1,0 +1,22 @@
+{
+  "Dashboard": "Tablero",
+  "Customers": "Clientes",
+  "Products": "Productos",
+  "Sales": "Ventas",
+  "Settings": "Configuración",
+  "Email": "Correo Electrónico",
+  "Password": "Contraseña",
+  "Save": "Guardar",
+  "Cancel": "Cancelar",
+  "New Customer": "Nuevo Cliente",
+  "New Product": "Nuevo Producto",
+  "New Sale": "Nueva Venta",
+  "Create": "Crear",
+  "Edit": "Editar",
+  "Delete": "Eliminar",
+  "Search...": "Buscar...",
+  "Actions": "Acciones",
+  "Customer": "Cliente",
+  "Total Sales": "Ventas Totales",
+  "Accounts Receivable": "Cuentas por Cobrar"
+}
